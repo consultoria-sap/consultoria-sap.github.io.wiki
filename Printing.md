@@ -17,6 +17,13 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
 <p>I am on a new page</p>
 ```
 
+## Head
+```html
+<link rel="stylesheet" href="https://consultoria-sap.github.io/css/gutenberg.css" media="print" charset="utf-8">
+<link rel="stylesheet" href="https://unpkg.com/gutenberg-css/dist/themes/modern.min.css" media="print" charset="utf-8">
+<link href='https://consultoria-sap.github.io/css/resaltar.css' media='print' rel='stylesheet' type='text/css'/>
+```
+
 ## Body
 
 + Usamos `<article>` para el cuerpo del documento
