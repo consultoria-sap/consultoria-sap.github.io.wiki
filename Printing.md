@@ -30,6 +30,19 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
 
 + Usamos `<article>` para el cuerpo del documento
   + Si hay que centrar en página, uso: `<div style="padding: 70px 0;">`
+  + Aviso por "Fuente original" + RSS:
+```html
+<div style="padding: 70px 0;">
+<div class="info">
+<p>El siguiente documento fue tomado de Internet, y procesado como un PDF a fines informativos.
+</p>
+<p>Por favor ayúdenos compartiendo el conocimiento de la mejor manera posible, no imprima el documento, puede enviarlo por correo electrónico o compartir el enlace donde lo ha obtenido en redes sociales, o bien, guardar el documento en su PC para futuras consultas. Imprimir el documento sería un error, e iría contra las Buenas Prácticas de <strong>Responsabilidad Social & Sustentable.</strong></p>
+<p>Se ha respetado todo el texto original del autor.
+<br />
+Fuente: xxxxxx.com/xxxx/xxx.html</p>
+</div>
+</div>
+```
 
 + Usamos `<footer>` para el pie de página
 ```html
