@@ -29,6 +29,8 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
 ## Body
 
 + Usamos `<article>` para el cuerpo del documento
+  + Si hay que centrar en página, uso: `<div style="padding: 70px 0;">`
+
 + Usamos `<footer>` para el pie de página
 ```html
 <footer>
