@@ -32,7 +32,7 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
   + Si hay que centrar en página, uso: `<div style="padding: 70px 0;">`
   + Aviso por "Fuente original" + RSS:
 ```html
-<div style="padding: 70px 0;">
+<div style="padding: 70px 0;" class="page-break-after">
 <div class="info">
 <p>El siguiente documento fue tomado de Internet, y procesado como un PDF a fines informativos.
 </p>
