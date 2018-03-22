@@ -15,6 +15,9 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
 <p>I am on a new page</p>
 ```
 
+### Sin enlaces
+Agregar `class="no-reformat"` a los enlaces
+
 ***
 
 # Uso general
