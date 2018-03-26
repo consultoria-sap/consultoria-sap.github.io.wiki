@@ -63,7 +63,7 @@ Fuente: xxxxxx.com/xxxx/xxx.html</p>
 + Usamos `<footer>` para el pie de página
 ```html
 <footer>
-PDF compartido en Consultoria-SAP.com 
+PDF compartido en <a href="https://www.consultoria-sap.com" title="Ser Consultor SAP">Consultoria-SAP.com</a> 
 </footer>
 ```
 
