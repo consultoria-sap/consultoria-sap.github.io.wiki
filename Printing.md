@@ -37,7 +37,7 @@ Agregar `class="no-reformat"` a los enlaces
 
 (function(i,n,j,e,m,c,t,css){ css=i.createElement(n);t=i.getElementsByTagName(c)[0];css.href=j;css.rel=e;css.media=m;t.insertAdjacentElement('beforeend',css);})(document,'link','https://consultoria-sap.github.io/css/resaltar.css','stylesheet','print','head');
 
-(function(i,n,j,e,m,c,t,css){ css=i.createElement(n);t=i.getElementsByTagName(c)[0];css.href=j;css.rel=e;css.media=m;t.insertAdjacentElement('beforeend',css);})(document,'link','https://consultoria-sap.github.io/css/no-ads.css','stylesheet','print','head');
+(function(i,n,j,e,m,c,t,css){ css=i.createElement(n);t=i.getElementsByTagName(c)[0];css.href=j;css.rel=e;css.media=m;t.insertAdjacentElement('beforeend',css);})(document,'link','https://consultoria-sap.github.io/css/no-ads.css','stylesheet','all','head');
 
 alert("Formatos de Impresión insertados; ahora editar para borrar elementos");
 ```
