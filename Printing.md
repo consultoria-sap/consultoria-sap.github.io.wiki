@@ -16,7 +16,10 @@ Para verificar versión del fork, y controlar últimas mejoras del mismo, ver: h
 ```
 
 ### Sin enlaces
-Agregar `class="no-reformat"` a los enlaces
+Agregar `class="no-reformat"` a los enlaces que se transforman.
+
+Sin embargo, edité el `gutenberg.css` para que no convierta enlaces al imprimir.
+Si quiero que convierta, agregar `class="link"`
 
 ***
 
