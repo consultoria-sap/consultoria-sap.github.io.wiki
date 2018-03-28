@@ -59,7 +59,7 @@ clear(console.log);
 <p>Por favor ayúdenos compartiendo el conocimiento de la mejor manera posible, no imprima el documento, puede enviarlo por correo electrónico o compartir el enlace donde lo ha obtenido en redes sociales, o bien, guardar el documento en su PC para futuras consultas. Imprimir el documento sería un error, e iría contra las Buenas Prácticas de <strong>Responsabilidad Social & Sustentable.</strong></p>
 <p>Se ha respetado todo el texto original del autor.
 <br /><br />
-<b>Fuente:</b> xxxxxx.com/xxxx/xxx.html
+Fuente: xxxxxx.com/xxxx/xxx.html
 </p>
 </div>
 </div>
