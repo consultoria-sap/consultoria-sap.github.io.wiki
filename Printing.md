@@ -77,8 +77,4 @@ PDF compartido en <a href="https://www.consultoria-sap.com" title="Ser Consultor
 * Falta encabezado
 * Depurar footer
 
-#### Testing in [html5](https://github.com/SidVal/Gutenberg/blob/master/docs/html5.html)
-```
-https://cdn.rawgit.com/SidVal/Gutenberg/master/docs/html5.html
-https://rawgit.com/SidVal/Gutenberg/master/docs/html5.html (dev)
-```
+#### Testing in [html5](https://consultoria-sap.github.io/print/)
